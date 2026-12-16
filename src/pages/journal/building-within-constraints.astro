@@ -1,0 +1,215 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+---
+
+<MainLayout
+  title="Building Within Constraints | Justin Ho"
+  description="On automation, adapting to a new environment, and learning to work with the tools available to us."
+>
+
+<article class="journal-post">
+    <a href="/journal" class="back-link">← Back to Journal</a>
+  <header class="journal-header">
+    <p class="journal-label">Journal</p>
+    <h1>Building Within Constraints</h1>
+    <p class="journal-meta">16 December 2026 · Technology and Reflections</p>
+    <p class="journal-intro">
+      On automation, adapting to a new environment, and learning to work with the tools available to us.
+    </p>
+  </header>
+
+  <section class="journal-content">
+    <p>One of the biggest adjustments I have had to make since moving from the media industry into a corporate engineering environment is the relationship I have with technology.</p>
+
+    <p>Coming from a background in freelance work and smaller production companies, I was accustomed to a certain degree of freedom. If I needed a piece of software, I could download it. If I found a service that could improve my workflow, I could subscribe to it. If something did not exist, I could explore the possibility of building it myself.</p>
+
+    <p>There were very few mountain passes I had to march through.</p>
+
+    <p>Working in a multinational corporation is a rather different experience.</p>
+
+    <h2>Solving a familiar problem</h2>
+
+    <p>I have always enjoyed finding ways to improve the way I work. Perhaps it comes from spending over a decade in post-production, where good organisation can make a considerable difference to the entire production process.</p>
+
+    <p>Previously, I developed something I called Post OS, a system designed around my own production workflow. With the help of OpenAI's Codex, I was able to turn ideas into working software without having a formal background in software development.</p>
+
+    <figure>
+      <div class="screens">
+        <a href="/images/journal/post-os/mission-control.png">
+          <img src="/images/journal/post-os/mission-control.png" width="2560" height="2980" loading="lazy" alt="Post OS overview of indexed drives and recent review comments" />
+        </a>
+        <a href="/images/journal/post-os/project-dashboard.png">
+          <img src="/images/journal/post-os/project-dashboard.png" width="2560" height="1990" loading="lazy" alt="Project dashboard listing active and archived productions" />
+        </a>
+        <a href="/images/journal/post-os/project-workspace.png">
+          <img src="/images/journal/post-os/project-workspace.png" width="2560" height="2820" loading="lazy" alt="Project workspace showing media totals, resources and backup settings" />
+        </a>
+      </div>
+      <figcaption>Post OS · Mission Control, the project dashboard and an individual project workspace. Select an image to view it full size.</figcaption>
+    </figure>
+
+    <p>Working in what I would loosely describe as the open web, I had the freedom to choose my technologies, experiment with different approaches and build something around the way I wanted to work.</p>
+
+    <p>When I moved into my current role, I encountered a familiar problem.</p>
+
+    <p>Every new media project came with a series of administrative tasks. Project numbers had to be assigned, records had to be created, folders had to be prepared, and information had to be maintained across different locations.</p>
+
+    <p>None of these tasks were particularly difficult. But they were repetitive, and as the number of projects grew, so did the administrative work that accompanied them.</p>
+
+    <p>Naturally, I wanted to automate some of it.</p>
+
+    <p>The difference this time was that I could not simply reach for the tools I was familiar with.</p>
+
+    <h2>A different environment</h2>
+
+    <p>Corporate IT environments come with their own set of considerations. Information security, data governance, software licensing and infrastructure compatibility all play a part in determining what tools are available to employees.</p>
+
+    <p>Coming from an environment where I was largely responsible for my own technology decisions, I initially found this rather frustrating.</p>
+
+    <p>But these restrictions exist for reasons that extend far beyond my individual workflow. What might be a perfectly reasonable decision for an independent creative professional may not necessarily be appropriate for an organisation operating at a global scale.</p>
+
+    <p>I could either continue wishing I had access to the tools I was comfortable with, or I could start exploring the ones that were already available to me.</p>
+
+    <p>I chose the latter.</p>
+
+    <h2>Building Media OS</h2>
+
+    <p>Over the course of several weeks, I began putting together a system I now call Media OS.</p>
+
+    <p>Rather than building a conventional software application, I explored the capabilities of the Microsoft ecosystem.</p>
+
+    <p>SharePoint became the foundation of the system, serving as a central database for production projects. Microsoft Power Automate handles the underlying registration logic, generating sequential project numbers, validating departmental information and creating project records.</p>
+
+    <p>Using Microsoft Copilot Studio, I developed an AI agent that could interact with the system through natural language. The agent was subsequently made available in Microsoft Teams, an application that was already part of my everyday working environment.</p>
+
+    <p>Instead of navigating through a series of forms and manually assigning project numbers, I could simply tell the agent that I wanted to create a new project, provide the necessary information and confirm the registration.</p>
+
+    <p>Power Automate Desktop takes care of another part of the process, creating standardised production folders on the company's internal network storage and updating the corresponding project records.</p>
+
+    <p>The system can also retrieve historical project information, allowing me to better understand production volumes and the distribution of work across departments.</p>
+
+    <p>What began as an attempt to eliminate a few repetitive tasks gradually evolved into something resembling a small media operations management system.</p>
+
+    <h2>It is not particularly elegant</h2>
+
+    <p>There are still limitations.</p>
+
+    <p>The cloud-based registration process and the desktop-based folder creation process are not fully connected. Licensing and infrastructure requirements mean that, for now, I still have to manually launch a desktop automation to complete the workflow.</p>
+
+    <p>There are several things I would have approached differently if I were building this in my own development environment.</p>
+
+    <p>But perhaps that is precisely the point.</p>
+
+    <p>The objective was not to build the most technically elegant system possible. It was to improve an existing process using the resources available to me.</p>
+
+    <p>And in that respect, it is a step forward.</p>
+
+    <p>Media OS is currently a working prototype, ready to be tested against actual production assignments. There will undoubtedly be things to improve as I begin using it more regularly.</p>
+
+    <h2>Embracing change</h2>
+
+    <p>I find it quite interesting that, after spending so many years developing my skills as a video editor and visual storyteller, I now find myself learning about databases, automation, AI agents and enterprise systems.</p>
+
+    <p>These were not necessarily things I had imagined myself doing a few years ago.</p>
+
+    <p>But I think there is value in being willing to move beyond the boundaries of one's own professional discipline.</p>
+
+    <p>The emergence of AI has made it increasingly possible for people like myself, without a formal software engineering background, to explore ideas that would previously have been beyond our technical capabilities.</p>
+
+    <p>At the same time, moving into a corporate environment has taught me that embracing technology is not always about having access to the latest or most powerful tools.</p>
+
+    <p>Sometimes, it is about understanding the environment you are in, recognising the possibilities within it, and finding a way to make things work.</p>
+
+    <p>I still appreciate the freedom of building things in my own environment. But I am also beginning to appreciate the different kind of creativity that comes from working within constraints.</p>
+
+    <p>After all, creativity has never really been about having unlimited resources.</p>
+
+    <p>It is about what we choose to do with the resources we have.</p>
+  </section>
+</article>
+</MainLayout>
+
+<style>
+.journal-post {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+  .back-link {
+    display: inline-block;
+    margin-bottom: 32px;
+    color: var(--muted);
+    text-decoration: none;
+  }
+
+  .back-link:hover {
+    text-decoration: underline;
+  }
+
+  .journal-header {
+    margin-bottom: 48px;
+  }
+
+  .journal-label {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+
+  .journal-intro {
+    font-size: 1.2rem;
+    line-height: 1.7;
+    color: var(--muted);
+    max-width: 640px;
+  }
+
+  .journal-content p {
+    margin-bottom: 1.2rem;
+    line-height: 1.8;
+  }
+
+  h2 {
+    margin: 2.5rem 0 1rem;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+  }
+
+  figure {
+    margin: 2rem 0;
+  }
+
+  .screens {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .screens a {
+    display: grid;
+    align-items: center;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: zoom-in;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  figcaption {
+    margin-top: 12px;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+
+  @media (max-width: 600px) {
+    .screens {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

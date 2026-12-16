@@ -2,6 +2,13 @@
 
 export const journalPosts = [
   {
+    title: "Building Within Constraints",
+    category: "Technology and Reflections",
+    description:
+      "How I went from building Post OS for my own editing workflow to automating project registration with the Microsoft tools available at work.",
+    href: "/journal/building-within-constraints",
+  },
+  {
     title: "The Moments Between",
     category: "Photography",
     description:
