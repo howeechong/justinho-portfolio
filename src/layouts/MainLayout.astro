@@ -2,9 +2,13 @@
 import "../styles/global.css";
 
 const {
+  is404 = false,
   title = "Justin Ho",
   description = "Portfolio, photography, videography and writing by Justin Ho."
 } = Astro.props;
+
+const pathname = Astro.url.pathname;
+const canonical = new URL(pathname.endsWith("/") ? pathname : pathname + "/", Astro.site);
 ---
 
 <!doctype html>
@@ -20,6 +24,9 @@ const {
 
   <title>{title}</title>
   <meta name="description" content={description} />
+  {is404
+    ? <meta name="robots" content="noindex" />
+    : <link rel="canonical" href={canonical.href} />}
 </head>
 
   <body>
@@ -27,10 +34,10 @@ const {
       <a href="/" class="site-logo">Justin Ho</a>
 
       <nav class="site-nav">
-        <a href="/portfolio">Portfolio</a>
-        <a href="/journal">Journal</a>
-        <a href="/about">About</a>
-        <a href="/contact">Contact</a>
+        <a href="/portfolio/">Portfolio</a>
+        <a href="/journal/">Journal</a>
+        <a href="/about/">About</a>
+        <a href="/contact/">Contact</a>
       </nav>
     </header>
 

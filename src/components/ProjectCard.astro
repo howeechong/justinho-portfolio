@@ -1,6 +1,6 @@
 ---
 const { title, category, client, thumbnail, slug, link } = Astro.props;
-const href = link ?? `/portfolio/${slug}`;
+const href = link ?? `/portfolio/${slug}/`;
 ---
 
 <a class="card" href={href}>

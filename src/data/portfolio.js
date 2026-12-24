@@ -68,7 +68,7 @@ export const portfolioProjects = [
     category: "Photography",
     client: "On Set",
     slug: "behind-the-scenes",
-    link: "/photography/behind-the-scenes",
+    link: "/photography/behind-the-scenes/",
     thumbnail: "/images/photography/behind-the-scenes/BTS_7.jpg"
   },
 
@@ -77,7 +77,7 @@ export const portfolioProjects = [
     category: "Photography",
     client: "Galaxy Touch Singapore",
     slug: "touch-rugby",
-    link: "/photography/touch-rugby",
+    link: "/photography/touch-rugby/",
     thumbnail: "/images/photography/touch-rugby/TR_5.jpg"
   },
 
@@ -86,7 +86,7 @@ export const portfolioProjects = [
     category: "Photography",
     client: "Cultural Documentary",
     slug: "jeju-haenyeo",
-    link: "/photography/jeju-haenyeo",
+    link: "/photography/jeju-haenyeo/",
     thumbnail: "/images/photography/jeju-haenyeo/JEJU_1.jpg"
   }
 ];
